@@ -1,4 +1,4 @@
-function fibsRec(n) {
+function fibonacciRecursive(n) {
   console.log("This was printed recursively");
   if (n <= 0) return [];
   if (n === 1) return [0];
@@ -7,4 +7,4 @@ function fibsRec(n) {
   seq.push(seq[seq.length - 1] + seq[seq.length - 2]);
   return seq;
 }
-console.log(fibsRec(10));
+console.log(fibonacciRecursive(10));
